@@ -1,0 +1,17 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+dontinline,bench/GameCharacterBenchmark$CharacterRole.performAction
+dontinline,bench/GameCharacterBenchmark$Healer.performAction
+dontinline,bench/GameCharacterBenchmark$Mage.performAction
+dontinline,bench/GameCharacterBenchmark$Rogue.performAction
+dontinline,bench/GameCharacterBenchmark$Warrior.performAction
+dontinline,bench/GameCharacterBenchmark.applyEnum
+dontinline,bench/GameCharacterBenchmark.randomKind
+dontinline,bench/GameCharacterBenchmark.randomRole
+inline,bench/GameCharacterBenchmark.dynamic_dispatch_reflection
+inline,bench/GameCharacterBenchmark.setup
+inline,bench/GameCharacterBenchmark.static_enum_inference
+inline,bench/GameCharacterBenchmark.static_monomorphic_call

@@ -1,0 +1,16 @@
+bench\GameCharacterBenchmark$Mage.class
+bench\GameCharacterBenchmark.class
+bench\GameCharacterBenchmark$Warrior.class
+bench\jmh_generated\GameCharacterBenchmark_jmhType.class
+bench\jmh_generated\GameCharacterBenchmark_dynamic_dispatch_reflection_jmhTest.class
+bench\jmh_generated\GameCharacterBenchmark_static_enum_inference_jmhTest.class
+bench\GameCharacterBenchmark$RoleKind.class
+bench\jmh_generated\GameCharacterBenchmark_jmhType_B2.class
+bench\GameCharacterBenchmark$CharacterRole.class
+bench\GameCharacterBenchmark$Rogue.class
+bench\jmh_generated\GameCharacterBenchmark_jmhType_B1.class
+bench\jmh_generated\GameCharacterBenchmark_jmhType_B3.class
+META-INF\BenchmarkList
+bench\jmh_generated\GameCharacterBenchmark_static_monomorphic_call_jmhTest.class
+META-INF\CompilerHints
+bench\GameCharacterBenchmark$Healer.class
